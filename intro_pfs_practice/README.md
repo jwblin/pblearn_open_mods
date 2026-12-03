@@ -31,13 +31,18 @@ intro_pfs_practice/
 
 ## File naming
 
-Each file in `questions/` is named for the concept it teaches,
-coupled with its question type: `<concept>N.md` for a `code`
-question, `<concept>_mcN.md` for a multiple-choice question, and
-`<concept>_shortN.md` for a short-answer question (e.g.
+Each file in `questions/` is named for the concept it teaches. Only
+some filenames also name the question type -- `<concept>N.md` for a
+`code` question, `<concept>_mcN.md` for a multiple-choice question,
+and `<concept>_shortN.md` for a short-answer question (e.g.
 `numpy_1d_arrays7.md`, `conditionals_mc3.md`,
-`modules_imports_short8.md`). This makes a question's type legible
-from its filename alone.
+`modules_imports_short8.md`), making that question's type legible
+from its filename alone. Not every file follows this: a concept
+whose questions are all one type has no reason to add a type suffix,
+and `arithmetic` (the one concept with numbered sub-groups, e.g.
+`arithmetic1`/`arithmetic1-13`) doesn't use a type suffix regardless
+of a given file's own type. A question's actual `type:` is always in
+its own front matter, regardless of what the filename shows.
 
 ## License
 
