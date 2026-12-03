@@ -1,0 +1,37 @@
+---
+id: intro_pfs_practice.numpy_2d_vectorized_indexing30
+type: code
+title: Reading one row of a boolean mask of well-drawdown flags
+teaches: numpy_2d_vectorized_indexing
+requires: numpy_2d_indexing, numpy_2d_vectorized_ops
+---
+A hydrologist logs well drawdown (in meters) at `6` points arranged in a
+`3`-row, `2`-column grid: `[[0.1, 1.8], [0.2, 2.5], [0.3, 3.1]]`. Import
+`numpy` under its conventional alias `np`. Assign `drawdown` the array
+built from that nested list. Assign `mask` the result of `drawdown >
+1.0`. A boolean array indexes just like any other array: using numpy's
+comma notation, print the second row of `mask`, in full.
+
+```starter
+# your code here
+```
+
+```expected
+[False  True]
+```
+
+```solution
+import numpy as np
+
+drawdown = np.array([[0.1, 1.8], [0.2, 2.5], [0.3, 3.1]])
+mask = drawdown > 1.0
+print(mask[1, :])
+```
+
+```learn_more
+For more information on boolean arrays and indexing and
+operations using array syntax in two-dimensional NumPy arrays,
+see Sections 7.2.4 and 13.2.2-13.2.3 in Lin et al. (2022), *An
+Introduction to Python Programming for Scientists and
+Engineers.*
+```

@@ -1,0 +1,33 @@
+---
+id: intro_pfs_practice.while_loops_basic9
+type: code
+title: Filling a pressure vessel to capacity with a while loop
+teaches: while_loops_basic
+requires: conditionals, incrementing
+---
+A pressure vessel fills by `1.5` psi each pump cycle. Assign `volume` the value `0.0`. Using a loop, add `1.5` to `volume` until it is at least `4.5`, then print `volume`.
+
+```starter
+# your code here
+```
+
+```expected
+4.5
+```
+
+```tests
+assert volume == 4.5
+```
+
+```solution
+volume = 0.0
+while volume < 4.5:
+    volume += 1.5
+print(volume)
+```
+
+```learn_more
+For more information on while loops, see Section 8.2.4 in Lin et
+al. (2022), *An Introduction to Python Programming for Scientists
+and Engineers.*
+```

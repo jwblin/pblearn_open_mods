@@ -1,0 +1,25 @@
+---
+id: intro_pfs_practice.numpy_2d_arrays39
+type: short
+title: Determining the shape of a grid of ones
+teaches: numpy_2d_arrays
+requires: numpy_1d_arrays
+answer:
+  - (4, 5)
+---
+
+Without running any code, what is the shape of the array created by the
+following program?
+
+```
+import numpy as np
+
+grid = np.ones((4, 5))
+```
+
+```learn_more
+For more information on creating basic two-dimensional NumPy
+arrays, see Sections 7.2.1-7.2.2 in Lin et al. (2022), *An
+Introduction to Python Programming for Scientists and
+Engineers.*
+```

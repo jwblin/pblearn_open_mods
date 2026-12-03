@@ -1,0 +1,36 @@
+---
+id: intro_pfs_practice.conditionals25
+type: code
+title: Classifying a observatory reading into three bands
+teaches: conditionals
+requires: booleans
+---
+A observatory's wind speed reads `58.3` km/h. Readings below `41.9` are `LOW`, readings above `106.5` are `HIGH`, and anything else is `NORMAL`. Assign `wind_speed` the value `58.3`. Using `if`/`elif`/`else`, print the correct one-word classification.
+
+```starter
+# your code here
+```
+
+```expected
+NORMAL
+```
+
+```tests
+assert wind_speed == 58.3
+```
+
+```solution
+wind_speed = 58.3
+if wind_speed < 41.9:
+    print("LOW")
+elif wind_speed > 106.5:
+    print("HIGH")
+else:
+    print("NORMAL")
+```
+
+```learn_more
+For more information on branching statements, see Section 6.2.4 in
+Lin et al. (2022), *An Introduction to Python Programming for
+Scientists and Engineers.*
+```
